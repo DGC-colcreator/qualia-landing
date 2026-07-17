@@ -267,9 +267,9 @@
   .wa-float:hover{transform:scale(1.08)}
   .wa-float svg{width:30px;height:30px;color:#fff}
 
-  /* ---------- REVEAL ---------- */
-  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s ease}
-  .reveal.on{opacity:1;transform:none}
+  /* ---------- REVEAL (solo se ocultan si hay JS activo) ---------- */
+  .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s ease}
+  .js .reveal.on{opacity:1;transform:none}
   .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 
   /* ---------- RESPONSIVE ---------- */
@@ -557,4 +557,4 @@
   <div class="wrap">
     <h2 class="reveal">Tu empresa en orden.<br><span class="serif" style="color:var(--accent)">Sin el papeleo.</span></h2>
     <p class="reveal d1">Escríbenos y te mostramos Qualia funcionando en vivo — con el caso real de una empresa que opera con él todos los días.</p>
-    <a class="btn btn-wa reveal d2" href="https://wa.me/573128503728?text=Hola%20Daniel%2C%20quiero%20ver%20Qualia%20func
+    <a class="btn btn-wa reveal d2" href="https://wa.me/573128503728?text=Hola
